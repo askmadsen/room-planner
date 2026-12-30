@@ -1,0 +1,89 @@
+# Builds the Room Planner program on GitHub whenever you push code.
+#  - every push / pull request: builds Windows + Linux and keeps the files for 30 days (Actions tab)
+#  - pushing a version tag like v1.0: also publishes them on the Releases page
+name: Build program
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:        # lets you start a build by hand from the Actions tab
+
+permissions:
+  contents: write           # needed to attach files to a Release
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-22.04      # older Linux = the file runs on more systems
+            name: linux
+          - os: windows-latest
+            name: windows
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Linux libraries that Qt needs
+        if: matrix.name == 'linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1 libglib2.0-0
+
+      - name: Install build tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt pyinstaller
+
+      - name: Tests (Linux)
+        if: matrix.name == 'linux'
+        run: |
+          python -m pip install pytest
+          QT_QPA_PLATFORM=offscreen python -m pytest tests -q
+
+      - name: Build
+        run: pyinstaller --noconfirm --clean --log-level WARN packaging/RoomPlanner.spec
+
+      - name: Self-test (Linux)
+        if: matrix.name == 'linux'
+        run: ./dist/RoomPlanner --selftest
+
+      - name: Self-test (Windows)
+        if: matrix.name == 'windows'
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath dist\RoomPlanner.exe -ArgumentList '--selftest' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "Self-test failed with exit code $($p.ExitCode)" }
+
+      - name: Package (Linux)
+        if: matrix.name == 'linux'
+        run: tar czf RoomPlanner-linux.tar.gz -C dist RoomPlanner      # keeps the "executable" flag
+
+      - name: Package (Windows)
+        if: matrix.name == 'windows'
+        shell: pwsh
+        run: Copy-Item dist\RoomPlanner.exe RoomPlanner-windows.exe
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: RoomPlanner-${{ matrix.name }}
+          path: |
+            RoomPlanner-linux.tar.gz
+            RoomPlanner-windows.exe
+          if-no-files-found: ignore
+
+      - name: Publish on the Releases page (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          files: |
+            RoomPlanner-linux.tar.gz
+            RoomPlanner-windows.exe
+          generate_release_notes: true

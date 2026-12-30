@@ -1,0 +1,53 @@
+{
+ "version": 2,
+ "units": "cm",
+ "rooms": [
+  {
+   "id": 1,
+   "name": "Room",
+   "type": "Bedroom",
+   "sides": [
+    [
+     400,
+     "R"
+    ],
+    [
+     350,
+     "R"
+    ],
+    [
+     400,
+     "R"
+    ],
+    [
+     350,
+     "R"
+    ]
+   ],
+   "dims": true,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "openings": [
+  {
+   "id": 2,
+   "room": 1,
+   "edge": 2,
+   "offset": 280,
+   "width": 90,
+   "kind": "door",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 3,
+   "room": 1,
+   "edge": 0,
+   "offset": 140,
+   "width": 120,
+   "kind": "window"
+  }
+ ],
+ "furniture": []
+}

@@ -1,0 +1,85 @@
+{
+ "version": 2,
+ "units": "cm",
+ "rooms": [
+  {
+   "id": 1,
+   "name": "Bedroom",
+   "type": "Bedroom",
+   "sides": [
+    [
+     335.0,
+     "R"
+    ],
+    [
+     361.0,
+     "R"
+    ],
+    [
+     107.0,
+     "L"
+    ],
+    [
+     24.0,
+     "R"
+    ],
+    [
+     220.0,
+     "R"
+    ],
+    [
+     25.0,
+     "L"
+    ],
+    [
+     8.0,
+     "R"
+    ],
+    [
+     360.0,
+     "R"
+    ]
+   ],
+   "x": 0.0,
+   "y": 0.0,
+   "dims": true
+  }
+ ],
+ "openings": [
+  {
+   "id": 2,
+   "room": 1,
+   "edge": 4,
+   "offset": 136,
+   "width": 84,
+   "kind": "door",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 3,
+   "room": 1,
+   "edge": 0,
+   "offset": 23,
+   "width": 10,
+   "kind": "outlet"
+  },
+  {
+   "id": 4,
+   "room": 1,
+   "edge": 0,
+   "offset": 205,
+   "width": 5,
+   "kind": "outlet"
+  },
+  {
+   "id": 5,
+   "room": 1,
+   "edge": 4,
+   "offset": 0,
+   "width": 5,
+   "kind": "outlet"
+  }
+ ],
+ "furniture": []
+}

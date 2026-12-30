@@ -1,0 +1,13 @@
+dist/
+build/
+.venv/
+.build-venv/
+__pycache__/
+*.pyc
+tools/.scratch-settings*.ini
+tools/.scratch.pdf
+.pytest_cache/
+
+# Notes and design drawings, only for this computer
+/TODO.md
+/docs/mockups/

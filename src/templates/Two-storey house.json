@@ -1,0 +1,1116 @@
+{
+ "version": 3,
+ "units": "cm",
+ "floors": [
+  "Ground floor",
+  "First floor"
+ ],
+ "rooms": [
+  {
+   "id": 2,
+   "name": "Hallway",
+   "type": "Hallway",
+   "sides": [
+    [
+     260.0,
+     "R"
+    ],
+    [
+     520.0,
+     "R"
+    ],
+    [
+     260.0,
+     "R"
+    ],
+    [
+     520.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 0.0,
+   "y": 0.0,
+   "material": "slate"
+  },
+  {
+   "id": 3,
+   "name": "Guest WC",
+   "type": "Bathroom",
+   "sides": [
+    [
+     260.0,
+     "R"
+    ],
+    [
+     160.0,
+     "R"
+    ],
+    [
+     260.0,
+     "R"
+    ],
+    [
+     160.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 0.0,
+   "y": 530.0
+  },
+  {
+   "id": 4,
+   "name": "Living room",
+   "type": "Living room",
+   "sides": [
+    [
+     560.0,
+     "R"
+    ],
+    [
+     450.0,
+     "R"
+    ],
+    [
+     560.0,
+     "R"
+    ],
+    [
+     450.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 270.0,
+   "y": 0.0,
+   "material": "chevron"
+  },
+  {
+   "id": 5,
+   "name": "Kitchen and dining",
+   "type": "Kitchen",
+   "sides": [
+    [
+     560.0,
+     "R"
+    ],
+    [
+     330.0,
+     "R"
+    ],
+    [
+     560.0,
+     "R"
+    ],
+    [
+     330.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 270.0,
+   "y": 460.0,
+   "material": "concrete"
+  },
+  {
+   "id": 47,
+   "name": "Landing",
+   "type": "Hallway",
+   "sides": [
+    [
+     260.0,
+     "R"
+    ],
+    [
+     520.0,
+     "R"
+    ],
+    [
+     260.0,
+     "R"
+    ],
+    [
+     520.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 0.0,
+   "y": 0.0,
+   "floor": 1,
+   "material": "oak"
+  },
+  {
+   "id": 48,
+   "name": "Main bedroom",
+   "type": "Bedroom",
+   "sides": [
+    [
+     560.0,
+     "R"
+    ],
+    [
+     400.0,
+     "R"
+    ],
+    [
+     560.0,
+     "R"
+    ],
+    [
+     400.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 270.0,
+   "y": 0.0,
+   "floor": 1,
+   "material": "carpet"
+  },
+  {
+   "id": 49,
+   "name": "Bedroom 2",
+   "type": "Bedroom",
+   "sides": [
+    [
+     300.0,
+     "R"
+    ],
+    [
+     380.0,
+     "R"
+    ],
+    [
+     300.0,
+     "R"
+    ],
+    [
+     380.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 270.0,
+   "y": 410.0,
+   "floor": 1,
+   "material": "oak"
+  },
+  {
+   "id": 50,
+   "name": "Bathroom",
+   "type": "Bathroom",
+   "sides": [
+    [
+     250.0,
+     "R"
+    ],
+    [
+     380.0,
+     "R"
+    ],
+    [
+     250.0,
+     "R"
+    ],
+    [
+     380.0,
+     "R"
+    ]
+   ],
+   "dims": false,
+   "x": 580.0,
+   "y": 410.0,
+   "floor": 1
+  }
+ ],
+ "openings": [
+  {
+   "id": 6,
+   "room": 2,
+   "edge": 3,
+   "offset": 200,
+   "width": 100,
+   "kind": "door",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 7,
+   "room": 2,
+   "edge": 1,
+   "offset": 200,
+   "width": 110,
+   "kind": "doorway",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 8,
+   "room": 2,
+   "edge": 1,
+   "offset": 400,
+   "width": 90,
+   "kind": "door",
+   "hinge": "right",
+   "swing": "in"
+  },
+  {
+   "id": 9,
+   "room": 3,
+   "edge": 0,
+   "offset": 140,
+   "width": 75,
+   "kind": "door",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 10,
+   "room": 4,
+   "edge": 0,
+   "offset": 120,
+   "width": 200,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 11,
+   "room": 4,
+   "edge": 1,
+   "offset": 120,
+   "width": 180,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 12,
+   "room": 5,
+   "edge": 2,
+   "offset": 120,
+   "width": 160,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 13,
+   "room": 5,
+   "edge": 1,
+   "offset": 90,
+   "width": 120,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 14,
+   "room": 3,
+   "edge": 2,
+   "offset": 90,
+   "width": 60,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 15,
+   "room": 4,
+   "edge": 1,
+   "offset": 360,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 16,
+   "room": 4,
+   "edge": 2,
+   "offset": 450,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 17,
+   "room": 5,
+   "edge": 1,
+   "offset": 40,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 18,
+   "room": 5,
+   "edge": 0,
+   "offset": 280,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 19,
+   "room": 2,
+   "edge": 3,
+   "offset": 60,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 51,
+   "room": 47,
+   "edge": 1,
+   "offset": 200,
+   "width": 100,
+   "kind": "doorway",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 52,
+   "room": 49,
+   "edge": 3,
+   "offset": 40,
+   "width": 85,
+   "kind": "door",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 53,
+   "room": 47,
+   "edge": 2,
+   "offset": 40,
+   "width": 80,
+   "kind": "door",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 54,
+   "room": 50,
+   "edge": 0,
+   "offset": 30,
+   "width": 80,
+   "kind": "door",
+   "hinge": "right",
+   "swing": "in"
+  },
+  {
+   "id": 55,
+   "room": 48,
+   "edge": 0,
+   "offset": 180,
+   "width": 200,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 56,
+   "room": 48,
+   "edge": 1,
+   "offset": 110,
+   "width": 160,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 57,
+   "room": 49,
+   "edge": 2,
+   "offset": 90,
+   "width": 120,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 58,
+   "room": 50,
+   "edge": 1,
+   "offset": 140,
+   "width": 80,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 59,
+   "room": 47,
+   "edge": 3,
+   "offset": 300,
+   "width": 90,
+   "kind": "window",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 60,
+   "room": 48,
+   "edge": 3,
+   "offset": 300,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 61,
+   "room": 48,
+   "edge": 1,
+   "offset": 40,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  },
+  {
+   "id": 62,
+   "room": 49,
+   "edge": 1,
+   "offset": 200,
+   "width": 20,
+   "kind": "outlet",
+   "hinge": "left",
+   "swing": "in"
+  }
+ ],
+ "furniture": [
+  {
+   "id": 20,
+   "room": 2,
+   "name": "Stairs",
+   "cat": "other",
+   "w": 100.0,
+   "d": 260.0,
+   "x": 130.0,
+   "y": 50.0,
+   "rot": 90.0,
+   "color": "#8c7b6b",
+   "locked": true
+  },
+  {
+   "id": 21,
+   "room": 2,
+   "name": "Shoe rack",
+   "cat": "storage",
+   "w": 80.0,
+   "d": 30.0,
+   "x": 245.0,
+   "y": 140.0,
+   "rot": 90.0,
+   "color": "#8a8f73",
+   "locked": false
+  },
+  {
+   "id": 22,
+   "room": 2,
+   "name": "Coat closet",
+   "cat": "wardrobe",
+   "w": 100.0,
+   "d": 50.0,
+   "x": 50.0,
+   "y": 495.0,
+   "rot": 180.0,
+   "color": "#8d7a66",
+   "locked": false
+  },
+  {
+   "id": 23,
+   "room": 2,
+   "name": "Floor mirror",
+   "cat": "mirror",
+   "w": 60.0,
+   "d": 12.0,
+   "x": 254.0,
+   "y": 340.0,
+   "rot": 90.0,
+   "color": "#b9c8d4",
+   "locked": false
+  },
+  {
+   "id": 24,
+   "room": 3,
+   "name": "Toilet",
+   "cat": "toilet",
+   "w": 40.0,
+   "d": 65.0,
+   "x": 32.5,
+   "y": 650.0,
+   "rot": 270.0,
+   "color": "#e4e8ec",
+   "locked": false
+  },
+  {
+   "id": 25,
+   "room": 3,
+   "name": "Sink",
+   "cat": "sink",
+   "w": 60.0,
+   "d": 45.0,
+   "x": 237.5,
+   "y": 660.0,
+   "rot": 90.0,
+   "color": "#c9dbe6",
+   "locked": false
+  },
+  {
+   "id": 26,
+   "room": 4,
+   "name": "Sofa, 3-seat",
+   "cat": "sofa",
+   "w": 220.0,
+   "d": 95.0,
+   "x": 782.5,
+   "y": 110.0,
+   "rot": 90.0,
+   "color": "#8e72b3",
+   "locked": false
+  },
+  {
+   "id": 27,
+   "room": 4,
+   "name": "Armchair",
+   "cat": "armchair",
+   "w": 80.0,
+   "d": 85.0,
+   "x": 680.0,
+   "y": 407.5,
+   "rot": 180.0,
+   "color": "#b9786f",
+   "locked": false
+  },
+  {
+   "id": 28,
+   "room": 4,
+   "name": "TV stand",
+   "cat": "tv",
+   "w": 160.0,
+   "d": 40.0,
+   "x": 290.0,
+   "y": 80.0,
+   "rot": 270.0,
+   "color": "#5a5f6b",
+   "locked": false
+  },
+  {
+   "id": 29,
+   "room": 4,
+   "name": "Coffee table",
+   "cat": "coffee_table",
+   "w": 110.0,
+   "d": 60.0,
+   "x": 655.0,
+   "y": 110.0,
+   "rot": 90.0,
+   "color": "#9c7b5c",
+   "locked": false
+  },
+  {
+   "id": 30,
+   "room": 4,
+   "name": "Rug, large",
+   "cat": "rug",
+   "w": 240.0,
+   "d": 170.0,
+   "x": 685.04,
+   "y": 144.96,
+   "rot": 45.0,
+   "color": "#d6a6a0",
+   "locked": false
+  },
+  {
+   "id": 31,
+   "room": 4,
+   "name": "Plant, large",
+   "cat": "plant",
+   "w": 50.0,
+   "d": 50.0,
+   "x": 305.36,
+   "y": 414.64,
+   "rot": 225.0,
+   "color": "#5f9e5a",
+   "locked": false
+  },
+  {
+   "id": 32,
+   "room": 4,
+   "name": "Floor lamp",
+   "cat": "lamp",
+   "w": 40.0,
+   "d": 40.0,
+   "x": 801.72,
+   "y": 421.72,
+   "rot": 135.0,
+   "color": "#d8c48f",
+   "locked": false
+  },
+  {
+   "id": 33,
+   "room": 4,
+   "name": "Side table",
+   "cat": "side_table",
+   "w": 45.0,
+   "d": 45.0,
+   "x": 807.5,
+   "y": 244.5,
+   "rot": 90.0,
+   "color": "#a07c58",
+   "locked": false
+  },
+  {
+   "id": 34,
+   "room": 5,
+   "name": "Kitchen counter 120",
+   "cat": "counter",
+   "w": 120.0,
+   "d": 60.0,
+   "x": 330.0,
+   "y": 490.0,
+   "rot": 0.0,
+   "color": "#a9b2ba",
+   "locked": false
+  },
+  {
+   "id": 35,
+   "room": 5,
+   "name": "Kitchen counter 120",
+   "cat": "counter",
+   "w": 120.0,
+   "d": 60.0,
+   "x": 450.0,
+   "y": 490.0,
+   "rot": 0.0,
+   "color": "#a9b2ba",
+   "locked": false
+  },
+  {
+   "id": 36,
+   "room": 5,
+   "name": "Fridge",
+   "cat": "appliance",
+   "w": 60.0,
+   "d": 65.0,
+   "x": 797.5,
+   "y": 760.0,
+   "rot": 90.0,
+   "color": "#cfd4d9",
+   "locked": false
+  },
+  {
+   "id": 37,
+   "room": 5,
+   "name": "Stove",
+   "cat": "appliance",
+   "w": 60.0,
+   "d": 60.0,
+   "x": 800.0,
+   "y": 700.0,
+   "rot": 90.0,
+   "color": "#cfd4d9",
+   "locked": false
+  },
+  {
+   "id": 38,
+   "room": 5,
+   "name": "Dishwasher",
+   "cat": "appliance",
+   "w": 60.0,
+   "d": 60.0,
+   "x": 300.0,
+   "y": 760.0,
+   "rot": 180.0,
+   "color": "#cfd4d9",
+   "locked": false
+  },
+  {
+   "id": 39,
+   "room": 5,
+   "name": "Dining table (6)",
+   "cat": "dining_table",
+   "w": 180.0,
+   "d": 95.0,
+   "x": 540.0,
+   "y": 667.5,
+   "rot": 0.0,
+   "color": "#b58457",
+   "locked": false
+  },
+  {
+   "id": 40,
+   "room": 5,
+   "name": "Dining chair",
+   "cat": "chair",
+   "w": 45.0,
+   "d": 50.0,
+   "x": 480.0,
+   "y": 742.0,
+   "rot": 180.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 41,
+   "room": 5,
+   "name": "Dining chair",
+   "cat": "chair",
+   "w": 45.0,
+   "d": 50.0,
+   "x": 423.0,
+   "y": 667.5,
+   "rot": 270.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 42,
+   "room": 5,
+   "name": "Dining chair",
+   "cat": "chair",
+   "w": 45.0,
+   "d": 50.0,
+   "x": 540.0,
+   "y": 593.0,
+   "rot": 0.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 43,
+   "room": 5,
+   "name": "Dining chair",
+   "cat": "chair",
+   "w": 45.0,
+   "d": 50.0,
+   "x": 540.0,
+   "y": 742.0,
+   "rot": 180.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 44,
+   "room": 5,
+   "name": "Dining chair",
+   "cat": "chair",
+   "w": 45.0,
+   "d": 50.0,
+   "x": 600.0,
+   "y": 593.0,
+   "rot": 0.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 45,
+   "room": 5,
+   "name": "Dining chair",
+   "cat": "chair",
+   "w": 45.0,
+   "d": 50.0,
+   "x": 600.0,
+   "y": 742.0,
+   "rot": 180.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 46,
+   "room": 5,
+   "name": "Plant, small",
+   "cat": "plant",
+   "w": 35.0,
+   "d": 35.0,
+   "x": 812.5,
+   "y": 477.5,
+   "rot": 0.0,
+   "color": "#5f9e5a",
+   "locked": false
+  },
+  {
+   "id": 63,
+   "room": 47,
+   "name": "Stairs",
+   "cat": "other",
+   "w": 100.0,
+   "d": 260.0,
+   "x": 130.0,
+   "y": 50.0,
+   "rot": 90.0,
+   "color": "#8c7b6b",
+   "locked": true
+  },
+  {
+   "id": 64,
+   "room": 48,
+   "name": "King bed",
+   "cat": "bed",
+   "w": 180.0,
+   "d": 200.0,
+   "x": 480.0,
+   "y": 300.0,
+   "rot": 180.0,
+   "color": "#6f8fc4",
+   "locked": false
+  },
+  {
+   "id": 65,
+   "room": 48,
+   "name": "Nightstand",
+   "cat": "nightstand",
+   "w": 45.0,
+   "d": 40.0,
+   "x": 365.5,
+   "y": 380.0,
+   "rot": 180.0,
+   "color": "#7fa88f",
+   "locked": false
+  },
+  {
+   "id": 66,
+   "room": 48,
+   "name": "Nightstand",
+   "cat": "nightstand",
+   "w": 45.0,
+   "d": 40.0,
+   "x": 292.5,
+   "y": 380.0,
+   "rot": 180.0,
+   "color": "#7fa88f",
+   "locked": false
+  },
+  {
+   "id": 67,
+   "room": 48,
+   "name": "Wardrobe, large",
+   "cat": "wardrobe",
+   "w": 200.0,
+   "d": 60.0,
+   "x": 370.0,
+   "y": 30.0,
+   "rot": 0.0,
+   "color": "#8d7a66",
+   "locked": false
+  },
+  {
+   "id": 68,
+   "room": 48,
+   "name": "Armchair",
+   "cat": "armchair",
+   "w": 80.0,
+   "d": 85.0,
+   "x": 787.5,
+   "y": 360.0,
+   "rot": 90.0,
+   "color": "#b9786f",
+   "locked": false
+  },
+  {
+   "id": 69,
+   "room": 48,
+   "name": "Rug, large",
+   "cat": "rug",
+   "w": 240.0,
+   "d": 170.0,
+   "x": 480.0,
+   "y": 195.0,
+   "rot": 180.0,
+   "color": "#d6a6a0",
+   "locked": false
+  },
+  {
+   "id": 70,
+   "room": 48,
+   "name": "Floor lamp",
+   "cat": "lamp",
+   "w": 40.0,
+   "d": 40.0,
+   "x": 810.0,
+   "y": 20.0,
+   "rot": 0.0,
+   "color": "#d8c48f",
+   "locked": false
+  },
+  {
+   "id": 71,
+   "room": 48,
+   "name": "Plant, large",
+   "cat": "plant",
+   "w": 50.0,
+   "d": 50.0,
+   "x": 655.0,
+   "y": 25.0,
+   "rot": 0.0,
+   "color": "#5f9e5a",
+   "locked": false
+  },
+  {
+   "id": 72,
+   "room": 49,
+   "name": "Single bed",
+   "cat": "bed",
+   "w": 90.0,
+   "d": 200.0,
+   "x": 470.0,
+   "y": 505.0,
+   "rot": 90.0,
+   "color": "#6f8fc4",
+   "locked": false
+  },
+  {
+   "id": 73,
+   "room": 49,
+   "name": "Nightstand",
+   "cat": "nightstand",
+   "w": 45.0,
+   "d": 40.0,
+   "x": 550.0,
+   "y": 435.5,
+   "rot": 90.0,
+   "color": "#7fa88f",
+   "locked": false
+  },
+  {
+   "id": 74,
+   "room": 49,
+   "name": "Desk",
+   "cat": "desk",
+   "w": 120.0,
+   "d": 60.0,
+   "x": 420.0,
+   "y": 760.0,
+   "rot": 180.0,
+   "color": "#c7a26a",
+   "locked": false
+  },
+  {
+   "id": 75,
+   "room": 49,
+   "name": "Office chair",
+   "cat": "chair",
+   "w": 55.0,
+   "d": 55.0,
+   "x": 542.5,
+   "y": 762.5,
+   "rot": 90.0,
+   "color": "#9aa3ad",
+   "locked": false
+  },
+  {
+   "id": 76,
+   "room": 49,
+   "name": "Wardrobe",
+   "cat": "wardrobe",
+   "w": 100.0,
+   "d": 60.0,
+   "x": 540.0,
+   "y": 680.0,
+   "rot": 90.0,
+   "color": "#8d7a66",
+   "locked": false
+  },
+  {
+   "id": 77,
+   "room": 49,
+   "name": "Plant, small",
+   "cat": "plant",
+   "w": 35.0,
+   "d": 35.0,
+   "x": 287.5,
+   "y": 427.5,
+   "rot": 0.0,
+   "color": "#5f9e5a",
+   "locked": false
+  },
+  {
+   "id": 78,
+   "room": 50,
+   "name": "Bathtub",
+   "cat": "bath",
+   "w": 170.0,
+   "d": 75.0,
+   "x": 745.0,
+   "y": 752.5,
+   "rot": 180.0,
+   "color": "#a8cbe0",
+   "locked": false
+  },
+  {
+   "id": 79,
+   "room": 50,
+   "name": "Toilet",
+   "cat": "toilet",
+   "w": 40.0,
+   "d": 65.0,
+   "x": 620.0,
+   "y": 757.5,
+   "rot": 180.0,
+   "color": "#e4e8ec",
+   "locked": false
+  },
+  {
+   "id": 80,
+   "room": 50,
+   "name": "Sink",
+   "cat": "sink",
+   "w": 60.0,
+   "d": 45.0,
+   "x": 800.0,
+   "y": 432.5,
+   "rot": 0.0,
+   "color": "#c9dbe6",
+   "locked": false
+  },
+  {
+   "id": 81,
+   "room": 50,
+   "name": "Laundry basket",
+   "cat": "basket",
+   "w": 45.0,
+   "d": 35.0,
+   "x": 712.5,
+   "y": 427.5,
+   "rot": 0.0,
+   "color": "#c8ad84",
+   "locked": false
+  },
+  {
+   "id": 82,
+   "room": 47,
+   "name": "Bookshelf",
+   "cat": "bookshelf",
+   "w": 80.0,
+   "d": 30.0,
+   "x": 245.0,
+   "y": 480.0,
+   "rot": 90.0,
+   "color": "#7d6a57",
+   "locked": false
+  },
+  {
+   "id": 83,
+   "room": 47,
+   "name": "Plant, small",
+   "cat": "plant",
+   "w": 35.0,
+   "d": 35.0,
+   "x": 17.5,
+   "y": 502.5,
+   "rot": 180.0,
+   "color": "#5f9e5a",
+   "locked": false
+  }
+ ]
+}
